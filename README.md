@@ -43,6 +43,7 @@ I'm passionate about building intelligent solutions at the intersection of **Art
 **1. Smart Rehabilitation Glove**
 - AI-based hand gesture and rehabilitation research.
 - Exploring sensor-based movement classification.
+- Github https://github.com/Karnika08-rs/Smart-Rehab-Glove
 
 **2. Medical AI Projects**
 - Exploring intelligent healthcare solutions using AI and ML.
